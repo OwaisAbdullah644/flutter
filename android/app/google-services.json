@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "869414670907",
+    "project_id": "aspireedge-8caf1",
+    "storage_bucket": "aspireedge-8caf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869414670907:android:b1281d01fd028267dac21e",
+        "android_client_info": {
+          "package_name": "com.example.aspire_edge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCngdKHgueUX2IaER926_zFtwAC6ymCOTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
