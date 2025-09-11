@@ -1,6 +1,5 @@
 import 'package:aspire_edge/admin/add_quiz.dart';
 import 'package:aspire_edge/admin/quiz_list.dart';
-import 'package:aspire_edge/quiz/quiz_attempt.dart';
 import 'package:aspire_edge/quiz/quiz_catalog.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -25,7 +24,9 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'AspireEdge Quiz',
       theme: ThemeData(primarySwatch: Colors.blue),
-      home: QuizCatalogPage(),
+
+      // ✅ Start from Quiz Catalog Page (with dummy userId)
+      home: QuizCatalogPage(userId: 'userId')
     );
   }
 }
